@@ -186,6 +186,8 @@ a:hover { color: var(--blue); text-decoration-color: currentColor; }
 .btn--outline:hover { background: var(--blue); color: #fff; box-shadow: 0 14px 28px rgba(0, 107, 214, .28); }
 .btn--on-navy { background: transparent; border-color: #fff; color: #fff; }
 .btn--on-navy:hover { background: #fff; color: var(--blue-dark); }
+.btn--white { background: #fff; border-color: #fff; color: var(--ink-blue); }
+.btn--white:hover { background: #eaf4ff; color: var(--ink-blue); box-shadow: 0 14px 28px rgba(0, 0, 0, .28); }
 .btn--sm { min-height: var(--tap); padding: 10px 20px; font-size: 1.04rem; }
 .btn-row { display: flex; flex-direction: column; gap: var(--s3); }
 .btn[disabled] { opacity: .6; pointer-events: none; }
